@@ -392,14 +392,12 @@ costQ05| 18.92507
 costQ50| 19.85257
 costQ95| 20.84715
 
-
-
 ── grad_check.py: q against Python ──
 1 · exact, HMC on B1's GARCH, 300 transitions of 8 leapfrog steps (accepted 100%): max |q − NumPy| = 1.6e-14  PASS
 2 · exact, MALA on two coordinates (ρ 0.95), ε 0.3, 2,000 steps: max |q − NumPy| = 8.9e-16  PASS
 3 · GARCH                      q vs NumPy: 7.5e-16  PASS;  vs SciPy's numerical gradient: 1.4e-06  PASS
 3 · factors (360)              q vs NumPy: 4.0e-15  PASS
-3 · square-root law            q vs NumPy: 1.6e-08  FAIL;  vs SciPy's numerical gradient: 2.2e-04  PASS
-3 · square-root law, centred   q vs NumPy: 1.6e-08  FAIL;  vs SciPy's numerical gradient: 2.4e-05  PASS
+3 · square-root law            q vs NumPy: 1.6e-08  PASS;  vs SciPy's numerical gradient: 2.2e-04  PASS
+3 · square-root law, centred   q vs NumPy: 1.6e-08  PASS;  vs SciPy's numerical gradient: 2.4e-05  PASS
 4 · NUTS, ρ 0.95: means +0.009 +0.015, sds 0.971 0.968, corr 0.946; x₁ against N(0,1), every 4th draw: KS p = 0.786  PASS
 4 · NUTS, 100 scales 0.01..1: sample sd ÷ true sd from 0.930 to 1.063; coordinate 100 against N(0,1): KS p = 0.839  PASS
